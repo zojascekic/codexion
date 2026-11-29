@@ -3,20 +3,23 @@
 /*                                                        :::      ::::::::   */
 /*   log.c                                              :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zscekic <zscekic@student.42.fr>            +#+  +:+       +#+        */
+/*   By: Zoja <Zoja@student.42.fr>                  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 14:01:59 by Zoja              #+#    #+#             */
-/*   Updated: 2026/11/27 11:39:57 by zscekic          ###   ########.fr       */
+/*   Updated: 2026/11/29 19:31:45 by Zoja             ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "codexion.h"
 
 /*
-** log.c  (2/5 functions)
+** log.c  (3/5 functions)
 **
 **   void  log_state(t_coder *c, const char *msg)
 **         under print_mutex: print only if the simulation is still running
+**   void  log_take_and_compile(t_coder *c)
+**         2x "has taken a dongle" + "is compiling" in ONE lock, same time
+**         -> no other coder's line can slip in between
 **   void  log_burnout(t_sim *sim, int id)
 **         under print_mutex: set stopped FIRST, then print "burned out"
 **         -> every later log_state sees stopped and prints nothing

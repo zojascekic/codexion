@@ -188,6 +188,11 @@ never be mixed on one line. Inside the lock the stop flag is checked first, so
 nothing is printed once the simulation is over. Timestamps are taken inside the
 lock, so they always appear in increasing order.
 
+The two "has taken a dongle" lines and "is compiling" are printed together by
+`log_take_and_compile`, in one lock, so no other coder's line can appear
+between them. "is debugging" is printed **before** `release_both`, so a
+neighbour that grabs the freed dongles always logs after it.
+
 ### Partial failure during setup
 
 If a `malloc`, `pthread_mutex_init`, `pthread_cond_init` or `pthread_create`
