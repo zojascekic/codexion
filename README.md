@@ -266,20 +266,13 @@ waiting room:
 - POSIX threads: `man pthread_create`, `man pthread_mutex_lock`,
   `man pthread_cond_wait`, `man pthread_cond_timedwait`, and the overview at
   <https://man7.org/linux/man-pages/man7/pthreads.7.html>.
-- *Operating Systems: Three Easy Pieces* (Arpaci-Dusseau), chapters on locks,
-  condition variables and common concurrency problems:
-  <https://pages.cs.wisc.edu/~remzi/OSTEP/>.
-- E. G. Coffman, M. Elphick, A. Shoshani, *System Deadlocks*, ACM Computing
-  Surveys, 1971: the four conditions for deadlock.
 - The dining philosophers problem (E. W. Dijkstra), which Codexion is based on:
   <https://en.wikipedia.org/wiki/Dining_philosophers_problem>.
-- Binary heaps / priority queues: Cormen et al., *Introduction to Algorithms*,
-  chapter 6 (Heapsort).
-- C. L. Liu, J. W. Layland, *Scheduling Algorithms for Multiprogramming in a
-  Hard-Real-Time Environment*, 1973: earliest deadline first.
-- Valgrind's Helgrind and DRD manuals:
-  <https://valgrind.org/docs/manual/hg-manual.html>,
-  <https://valgrind.org/docs/manual/drd-manual.html>.
+- Threads, and how they share memory inside one process:
+  <https://en.wikipedia.org/wiki/Thread_(computing)>.
+- Binary heap, the structure behind the FIFO/EDF request queues
+  (sift up / sift down): <https://en.wikipedia.org/wiki/Binary_heap>.
+
 
 ### How AI was used
 
