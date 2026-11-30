@@ -6,7 +6,7 @@
 /*   By: zscekic <zscekic@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 14:00:53 by Zoja              #+#    #+#             */
-/*   Updated: 2026/11/27 11:31:22 by zscekic          ###   ########.fr       */
+/*   Updated: 2026/11/30 11:15:10 by zscekic          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,22 +20,6 @@
 # include <string.h>
 # include <sys/time.h>
 # include <unistd.h>
-
-/*
-** ------------------------------------------------------------------
-**  MUTEX MAP  (who protects what)
-**
-**  sim->stop_mutex     -> sim->stopped
-**  sim->print_mutex    -> stdout (one log line at a time)
-**  coder->mutex        -> coder->last_compile, coder->compile_count
-**  dongle->mutex       -> dongle->holder, released_at, queue
-**  dongle->cond        -> used with dongle->mutex to sleep / wake waiters
-**
-**  No lock needed (set before threads start, only read afterwards):
-**  sim->p, sim->start_time, coder->id, coder->first / second, coder->sim
-**  sim->sync_* receipts (only touched by main thread, before / after)
-** ------------------------------------------------------------------
-*/
 
 typedef enum e_sched
 {
