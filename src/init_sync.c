@@ -6,23 +6,11 @@
 /*   By: zscekic <zscekic@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 14:01:51 by Zoja              #+#    #+#             */
-/*   Updated: 2026/11/27 11:17:20 by zscekic          ###   ########.fr       */
+/*   Updated: 2026/11/30 11:12:59 by zscekic          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "codexion.h"
-
-/*
-** init_sync.c  (4/5 functions)
-**
-**   int         init_sync(t_sim *sim)
-**   static int  init_global_mutexes(t_sim *sim)
-**   static int  init_coder_mutexes(t_sim *sim)
-**   static int  init_dongle_sync(t_sim *sim)
-**
-** Every successful init is counted in a "receipt" (sim->sync_*),
-** so cleanup destroys exactly what was created, nothing more.
-*/
 
 static int	init_global_mutexes(t_sim *sim)
 {

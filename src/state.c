@@ -6,20 +6,11 @@
 /*   By: zscekic <zscekic@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 14:02:25 by Zoja              #+#    #+#             */
-/*   Updated: 2026/11/27 11:17:26 by zscekic          ###   ########.fr       */
+/*   Updated: 2026/11/30 11:13:55 by zscekic          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "codexion.h"
-
-/*
-** state.c  (2/5 functions)
-**
-**   int   is_stopped(t_sim *sim)     read  sim->stopped under stop_mutex
-**   void  set_stopped(t_sim *sim)    write sim->stopped under stop_mutex
-**
-**   Nobody touches sim->stopped directly: always through these two.
-*/
 
 int	is_stopped(t_sim *sim)
 {
@@ -38,10 +29,6 @@ void	set_stopped(t_sim *sim)
 	pthread_mutex_unlock(&sim->stop_mutex);
 }
 
-/*
-** Ring the bell of every dongle, so sleeping coders wake up and
-** notice the stop flag. Lock each dongle so no wake-up gets lost.
-*/
 void	wake_all(t_sim *sim)
 {
 	int	i;

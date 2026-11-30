@@ -6,22 +6,11 @@
 /*   By: zscekic <zscekic@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 14:01:43 by Zoja              #+#    #+#             */
-/*   Updated: 2026/11/27 11:17:17 by zscekic          ###   ########.fr       */
+/*   Updated: 2026/11/30 11:12:51 by zscekic          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "codexion.h"
-
-/*
-** heap_utils.c  (3/5 functions)
-**
-**   void  heap_swap(t_request *a, t_request *b)
-**   void  sift_up(t_heap *h, int i, t_sched s)     bubble up (push)
-**   void  sift_down(t_heap *h, int i, t_sched s)   sink down (pop)
-**
-** Array math:  parent = (i - 1) / 2   children = 2i + 1, 2i + 2
-** "a goes first" = compare_requests(a, b, s) < 0   (scheduler.c)
-*/
 
 void	heap_swap(t_request *a, t_request *b)
 {

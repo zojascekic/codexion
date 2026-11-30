@@ -6,24 +6,11 @@
 /*   By: zscekic <zscekic@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 14:01:48 by Zoja              #+#    #+#             */
-/*   Updated: 2026/11/27 11:17:21 by zscekic          ###   ########.fr       */
+/*   Updated: 2026/11/30 11:12:57 by zscekic          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "codexion.h"
-
-/*
-** heap.c  (5/5 functions)
-**
-**   int        heap_init(t_heap *h, int capacity)
-**   int        heap_push(t_heap *h, t_request req, t_sched s)
-**   t_request  heap_pop(t_heap *h, t_sched s)      (caller: size > 0)
-**   t_request  *heap_peek(t_heap *h)               NULL if empty
-**   void       heap_free(t_heap *h)
-**
-** Capacity 2 per dongle is enough: only its two neighbours can ever
-** wait for it, and each coder has at most one request in the line.
-*/
 
 int	heap_init(t_heap *h, int capacity)
 {

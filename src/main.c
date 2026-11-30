@@ -6,19 +6,11 @@
 /*   By: zscekic <zscekic@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 14:02:03 by Zoja              #+#    #+#             */
-/*   Updated: 2026/11/27 11:17:23 by zscekic          ###   ########.fr       */
+/*   Updated: 2026/11/30 11:13:31 by zscekic          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "codexion.h"
-
-/*
-** main.c  (2/5 functions)
-**
-**   static int  run_simulation(t_sim *sim)   start threads, wait for them
-**   int         main(int argc, char **argv)
-**       parse -> init_sim -> init_sync -> run_simulation -> cleanup
-*/
 
 static int	run_simulation(t_sim *sim)
 {

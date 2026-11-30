@@ -6,23 +6,11 @@
 /*   By: zscekic <zscekic@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 14:01:13 by Zoja              #+#    #+#             */
-/*   Updated: 2026/11/27 11:17:10 by zscekic          ###   ########.fr       */
+/*   Updated: 2026/11/30 11:12:24 by zscekic          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "codexion.h"
-
-/*
-** cleanup.c  (4/5 functions)
-**
-**   void         cleanup(t_sim *sim)
-**   static void  destroy_dongles(t_sim *sim)
-**   static void  destroy_coders(t_sim *sim)
-**   static void  destroy_global_mutexes(t_sim *sim)
-**
-** Safe on a half-built sim: mutex loops only go up to the receipts,
-** and free(NULL) does nothing (heaps never created have data = NULL).
-*/
 
 static void	destroy_dongles(t_sim *sim)
 {

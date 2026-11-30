@@ -6,30 +6,12 @@
 /*   By: zscekic <zscekic@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 14:01:39 by Zoja              #+#    #+#             */
-/*   Updated: 2026/11/27 11:37:44 by zscekic          ###   ########.fr       */
+/*   Updated: 2026/11/30 11:12:46 by zscekic          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "codexion.h"
 
-/*
-** dongle.c  (5/5 functions)
-**
-**   static long  new_ticket(t_coder *c)                     place in line
-**   static void  dongle_request(t_dongle *d, t_coder *c, long ticket)
-**   static void  dongle_release(t_dongle *d)                put down + bell
-**   int          take_both(t_coder *c)       both at once, never just one
-**   void         release_both(t_coder *c)
-**
-** Lock order: first->mutex, then second->mutex, then (inside)
-** c->mutex / stop_mutex. Never reverse.
-*/
-
-/*
-** Ticket = time of the request in microseconds, x1000 + coder id so two
-** tickets are never equal. The SAME ticket goes into both queues, so the
-** order of waiting coders is the same on every dongle.
-*/
 static long	new_ticket(t_coder *c)
 {
 	struct timeval	tv;
@@ -59,10 +41,6 @@ static void	dongle_release(t_dongle *d)
 	pthread_mutex_unlock(&d->mutex);
 }
 
-/*
-** Join both lines, then wait (holding NO dongle) until both are mine.
-** Only then take both together: nobody ever holds one dongle and waits.
-*/
 int	take_both(t_coder *c)
 {
 	long	ticket;

@@ -6,19 +6,11 @@
 /*   By: zscekic <zscekic@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 14:02:29 by Zoja              #+#    #+#             */
-/*   Updated: 2026/11/27 11:17:26 by zscekic          ###   ########.fr       */
+/*   Updated: 2026/11/30 11:14:01 by zscekic          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "codexion.h"
-
-/*
-** threads.c  (3/5 functions)
-**
-**   int   start_coders(t_sim *sim)          returns how many started
-**   void  join_coders(t_sim *sim, int n)    wait for the first n coders
-**   int   start_monitor(t_sim *sim)         1 if the monitor started
-*/
 
 int	start_coders(t_sim *sim)
 {

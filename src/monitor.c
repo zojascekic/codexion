@@ -6,21 +6,11 @@
 /*   By: zscekic <zscekic@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 14:02:07 by Zoja              #+#    #+#             */
-/*   Updated: 2026/11/27 11:17:23 by zscekic          ###   ########.fr       */
+/*   Updated: 2026/11/30 11:13:34 by zscekic          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "codexion.h"
-
-/*
-** monitor.c  (3/5 functions)
-**
-**   static int  check_burnout(t_sim *sim)   1 if a coder burned out
-**   static int  all_done(t_sim *sim)        1 if everyone compiled enough
-**   void        *monitor_routine(void *arg) the referee thread
-**
-** The monitor only READS coder data, through the locked getters.
-*/
 
 static int	check_burnout(t_sim *sim)
 {

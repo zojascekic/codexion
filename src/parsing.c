@@ -6,21 +6,11 @@
 /*   By: zscekic <zscekic@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 14:02:11 by Zoja              #+#    #+#             */
-/*   Updated: 2026/11/27 11:17:24 by zscekic          ###   ########.fr       */
+/*   Updated: 2026/11/30 11:13:39 by zscekic          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "codexion.h"
-
-/*
-** parsing.c  (5/5 functions)
-**
-**   static int  parse_error(const char *msg)       print "Error: msg", return 0
-**   static int  str_to_int(const char *s, int *out) check + convert one number
-**   static int  parse_scheduler(const char *s, t_sched *out)  fifo / edf
-**   static int  check_ranges(t_params *p)          values that make no sense
-**   int         parse_args(int argc, char **argv, t_params *p)
-*/
 
 static int	parse_error(const char *msg)
 {

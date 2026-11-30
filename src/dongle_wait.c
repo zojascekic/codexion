@@ -6,21 +6,11 @@
 /*   By: zscekic <zscekic@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 14:01:35 by Zoja              #+#    #+#             */
-/*   Updated: 2026/11/27 11:17:19 by zscekic          ###   ########.fr       */
+/*   Updated: 2026/11/30 11:12:33 by zscekic          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "codexion.h"
-
-/*
-** dongle_wait.c  (5/5 functions)
-**
-**   static long  ready_at(t_dongle *d, t_coder *c)      end of cooldown
-**   static int   is_my_turn(t_dongle *d, t_coder *c)
-**   static void  sleep_on(t_dongle *block, t_dongle *other, t_coder *c)
-**   int          wait_for_both(t_coder *c)    holds both dongle mutexes
-**   int          wait_alone(t_coder *c)       1 coder: wait for the end
-*/
 
 static long	ready_at(t_dongle *d, t_coder *c)
 {

@@ -6,21 +6,11 @@
 /*   By: zscekic <zscekic@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 14:01:29 by Zoja              #+#    #+#             */
-/*   Updated: 2026/11/27 11:39:07 by zscekic          ###   ########.fr       */
+/*   Updated: 2026/11/30 11:12:30 by zscekic          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "codexion.h"
-
-/*
-** coder.c  (1/5 functions)
-**
-**   void  *coder_routine(void *arg)   the life of one coder thread
-**
-** Even coders start 10 ms late, so odd coders get the first tickets:
-** coders 1, 3, ... compile together at t=0 instead of forming one long
-** line (each coder blocked by the one before it).
-*/
 
 void	*coder_routine(void *arg)
 {

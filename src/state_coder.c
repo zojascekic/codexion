@@ -6,23 +6,11 @@
 /*   By: zscekic <zscekic@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 14:02:22 by Zoja              #+#    #+#             */
-/*   Updated: 2026/11/27 11:17:25 by zscekic          ###   ########.fr       */
+/*   Updated: 2026/11/30 11:13:49 by zscekic          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "codexion.h"
-
-/*
-** state_coder.c  (4/5 functions)
-**
-**   long  get_last_compile(t_coder *c)
-**   void  set_last_compile(t_coder *c, long t)
-**   int   get_compile_count(t_coder *c)
-**   void  inc_compile_count(t_coder *c)
-**
-** Same pattern as is_stopped: lock, copy / change, unlock.
-** Written by the coder, read by the monitor -> c->mutex protects both.
-*/
 
 long	get_last_compile(t_coder *c)
 {
