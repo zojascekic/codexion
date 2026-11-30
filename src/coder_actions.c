@@ -6,7 +6,7 @@
 /*   By: zscekic <zscekic@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 14:01:22 by Zoja              #+#    #+#             */
-/*   Updated: 2026/11/30 11:12:28 by zscekic          ###   ########.fr       */
+/*   Updated: 2026/11/30 11:36:22 by zscekic          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,6 @@
 
 void	do_compile(t_coder *c)
 {
-	set_last_compile(c, get_time_ms());
 	log_take_and_compile(c);
 	precise_sleep(c->sim, c->sim->p.t_compile);
 	inc_compile_count(c);

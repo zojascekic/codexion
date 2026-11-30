@@ -164,6 +164,9 @@ of them.
   burnout (the subject allows 10 ms) and **no line can be printed after it**.
 - The monitor also stops the simulation when every coder has compiled at least
   `number_of_compiles_required` times.
+- The compile start time is taken inside `print_mutex`, and the same value is
+  saved as `last_compile_start` and printed, so the deadline always starts at
+  the logged "is compiling" time.
 
 ### Clean stop (no thread left sleeping)
 

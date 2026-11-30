@@ -6,7 +6,7 @@
 /*   By: zscekic <zscekic@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 14:01:59 by Zoja              #+#    #+#             */
-/*   Updated: 2026/11/30 11:13:25 by zscekic          ###   ########.fr       */
+/*   Updated: 2026/11/30 11:35:54 by zscekic          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,12 +27,15 @@ void	log_take_and_compile(t_coder *c)
 {
 	t_sim	*sim;
 	long	t;
+	long	now;
 
 	sim = c->sim;
 	pthread_mutex_lock(&sim->print_mutex);
+	now = get_time_ms();
+	set_last_compile(c, now);
+	t = now - sim->start_time;
 	if (!is_stopped(sim))
 	{
-		t = elapsed_ms(sim);
 		printf("%ld %d has taken a dongle\n", t, c->id);
 		printf("%ld %d has taken a dongle\n", t, c->id);
 		printf("%ld %d is compiling\n", t, c->id);
